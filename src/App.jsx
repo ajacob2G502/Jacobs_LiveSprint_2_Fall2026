@@ -19,7 +19,7 @@ function App() {
     if (alreadyAdded) return;
 
     selectedCourses.push(course);
-    setSelectedCourses(selectedCourses);
+    setSelectedCourses(...[selectedCourses]);
   }
 
   return (
